@@ -16,14 +16,15 @@ export const Navbar = () => {
       <div className="flex items-center gap-6">
         {links.map((link, index) => (
           <Link
+            key={index}
             href={link.href}
             className="text-black font-medium text-sm hover:text-neutral-500 transition duration-200"
           >
             {link.title}
           </Link>
         ))}
-        <button className="bg-[#4b76ed] px-3 py-[6px] rounded-lg text-white">
-          Start free trial
+        <button className="bg-[#2679f3] transition duration-200 hover:bg-[#2262C7] px-3 tracking-wide py-[6px] rounded-lg text-white font-[600] shadow-md text-shadow-md">
+          Get Started
         </button>
       </div>
     </div>
