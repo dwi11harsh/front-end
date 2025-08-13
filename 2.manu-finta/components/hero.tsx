@@ -1,8 +1,23 @@
+import Image from "next/image";
+
 export const Hero = () => {
   return (
     <div className="flex flex-col items-center w-full px-4 py-2 my-20">
       <BadgeButton />
       <HeroText />
+      {/* horizontal line */}
+      <div className="relative w-screen -mx-4 mt-28">
+        <div className="w-full h-px bg-neutral-300/50" />
+      </div>
+      <div className="mt-4 -mx-4">
+        <Image
+          src="/banner.webp"
+          alt="banner"
+          height={1000}
+          width={1000}
+          className="rounded-lg border border-slate-300/50 shadow-lg mask-b-from-20% mask-b-to-100%"
+        />
+      </div>
     </div>
   );
 };
